@@ -1,0 +1,37 @@
+{
+  "version": "hotfix_2025-10-17",
+  "offsets": {
+    "Anxiety": 4.65,
+    "Depression": 6.67,
+    "SocialRoles": -3.41
+  },
+  "decile_correction": [
+    "Anxiety",
+    "Depression"
+  ],
+  "tail_alignment": {
+    "domains": [
+      "Anxiety",
+      "Depression"
+    ],
+    "q": [
+      0.1,
+      0.9
+    ],
+    "blend": 0.5
+  },
+  "routing": {
+    "se_threshold": 0.28,
+    "near_thresholds": [
+      [
+        38,
+        42
+      ],
+      [
+        58,
+        62
+      ]
+    ],
+    "max_items": 16
+  }
+}
